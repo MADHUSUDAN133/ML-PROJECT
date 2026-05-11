@@ -1,0 +1,10 @@
+data/
+__pycache__/
+*.pyc
+venv/
+.env
+.ipynb_checkpoints/
+node_modules/
+dist/
+build/
+.vscode/
